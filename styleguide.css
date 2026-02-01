@@ -1,0 +1,32 @@
+:root {
+  --accentaccent-4: rgba(0, 0, 0, 1);
+  --textheadline: rgba(0, 0, 0, 1);
+  --textparagraph: rgba(111, 111, 111, 1);
+  --texton-accent-1: rgba(255, 255, 255, 1);
+  --accentaccent-1: rgba(72, 92, 17, 1);
+  --textlink: rgba(0, 0, 0, 1);
+  --heading-1-font-family: "Crimson Text", Helvetica;
+  --heading-1-font-weight: 400;
+  --heading-1-font-size: 60px;
+  --heading-1-letter-spacing: -1.7999999999999998px;
+  --heading-1-line-height: 90%;
+  --heading-1-font-style: normal;
+  --heading-3-font-family: "Crimson Text", Helvetica;
+  --heading-3-font-weight: 400;
+  --heading-3-font-size: 18px;
+  --heading-3-letter-spacing: -0.54px;
+  --heading-3-line-height: 100%;
+  --heading-3-font-style: normal;
+  --paragraph-font-family: "DM Sans", Helvetica;
+  --paragraph-font-weight: 400;
+  --paragraph-font-size: 15px;
+  --paragraph-letter-spacing: -0.075px;
+  --paragraph-line-height: 140%;
+  --paragraph-font-style: normal;
+  --link-font-family: "DM Sans", Helvetica;
+  --link-font-weight: 700;
+  --link-font-size: 14px;
+  --link-letter-spacing: -0.35px;
+  --link-line-height: 140%;
+  --link-font-style: normal;
+}
